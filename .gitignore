@@ -11,3 +11,7 @@ web/config.inc.php
 /hg-code.iml
 /nbproject
 /.vs
+
+# Documentation build output
+/site/
+/.venv/
